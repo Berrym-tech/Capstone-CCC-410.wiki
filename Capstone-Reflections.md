@@ -7,6 +7,8 @@ For this week my Capstone project group and I met at our client's location to di
 During this week, we setup the Network scan and emailed Mason Merriam (Director of Operations at Generator) about our progress and we have started to outline our Bi-Weekly reports
 
 ### Week 4
+This week was more of a setup week for our Sprint 2. This week we set up the servers with Windows Server 2022, labeled all ethernet cables connected to the network switch, reviewed the network scan which came back clean with nothing on it and had a meeting with Mason regarding our next steps including setting up bi-weekly reports to keep mason informed about what we will be doing. During this meeting, we talked about running a teaching meeting with Mason and a few others on how to use this new infrastructure and we will be creating documentation for them in case they need to set up user accounts.
+
 ### Week 5
 ### Week 6
 ### Week 7
