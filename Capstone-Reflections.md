@@ -9,10 +9,9 @@ During this week, we setup the Network scan and emailed Mason Merriam (Director 
 ### Week 4
 This week was more of a setup week for our Sprint 2. This week we set up the servers with Windows Server 2022, labeled all ethernet cables connected to the network switch, reviewed the network scan which came back clean with nothing on it and had a meeting with Mason regarding our next steps including setting up bi-weekly reports to keep mason informed about what we will be doing. During this meeting, we talked about running a teaching meeting with Mason and a few others on how to use this new infrastructure and we will be creating documentation for them in case they need to set up user accounts.
 
-### Week 5
-### Week 6
-### Week 7
 ### Week 8
+For this week we set up a test environment on the Leahy Center network to test out deployments of certain things as well as how we can go about configuring the window Server 2022. We also had to reorder a new APC Smart UPS because the rack mounted one we bought was a little to big for the rack.
+
 ### Week 9
 ### Week 10
 ### Week 11
