@@ -13,6 +13,9 @@ This week was more of a setup week for our Sprint 2. This week we set up the ser
 For this week we set up a test environment on the Leahy Center network to test out deployments of certain things as well as how we can go about configuring the window Server 2022. We also had to reorder a new APC Smart UPS because the rack mounted one we bought was a little to big for the rack.
 
 ### Week 9
+
+During our Spring Break I decided to stay back and do a few things for capstone. During this time I installed both servers, 1 at Leahy Center and the other at Generator. After this was done I made sure that the servers were connected to a Smart UPS so that it can gracefully shutdown if power goes out. After this was set we now can start building the infrastructure.
+ 
 ### Week 10
 ### Week 11
 ### Week 12
