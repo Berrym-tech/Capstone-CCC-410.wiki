@@ -30,3 +30,4 @@ This week was highly productive. We dedicated time on Saturday, April 13, outsid
 
 ### Week 13
 
+We're on track to get Generator on a working domain, but many planned implementations won't fit our timeframe. This week, I managed to develop an account deployment script for emailing user accounts to everyone. Additionally, we successfully licensed all systems with Windows 10/11 Pro, enabling us to domain join the remaining devices.
