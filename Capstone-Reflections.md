@@ -22,6 +22,8 @@ During this week, We installed the last piece of hardware for the servers. We in
 
 ### Week 11
 
+This week, we focused on finalizing the project. We caught up on overdue class assignments and ensured a smooth path to wrapping up the project. Additionally, we set up GitHub to allow everyone to view their tasks before the project ends, with a deadline of 4/13 to complete all major objectives.
+
 ### Week 12
 
 ### Week 13
