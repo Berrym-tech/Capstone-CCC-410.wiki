@@ -21,7 +21,7 @@ During our Spring Break I decided to stay back and do a few things for capstone.
 During this week, We installed the last piece of hardware for the servers. We installed our Smart UPS at generator which will allow a graceful shutdown of the servers if the power goes out. When we were done with this we connected the servers to the internet and made sure Chrome remote desktop was installed on them so we could work remote while configuring the servers.
 
 ### Week 11
+
 ### Week 12
+
 ### Week 13
-### Week 14
-### Week 15
