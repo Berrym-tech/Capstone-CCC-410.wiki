@@ -26,4 +26,7 @@ This week, we focused on finalizing the project. We caught up on overdue class a
 
 ### Week 12
 
+This week was highly productive. We dedicated time on Saturday, April 13, outside of regular hours, to complete several tasks for Generator. We successfully created and configured new segmented networks, implemented the domain we prepared, and set up recurring backups for each server. However, we faced a setback with Generator's workstations as they use Windows 10 Home, which doesn't support domain joining. This delay has become a significant obstacle for us, pushing our timeline back by about a week.
+
 ### Week 13
+
